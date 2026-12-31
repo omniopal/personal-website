@@ -62,36 +62,33 @@ export const GameInfo: React.FC<GameInfoProps> = ({
                                 <Chip label={boxType} color="success" variant={chipInfo.hasBox ? "filled" : "outlined"} />
                                 {chipInfo.hasManual !== undefined && <Chip label="Manual" color="success" variant={chipInfo.hasManual ? "filled" : "outlined"} />}
                                 <Chip label="Played" color="success" variant={chipInfo.hasPlayed ? "filled" : "outlined"} />
+                                {hasGlb && 
+                                    <Button
+                                        variant="transparent"
+                                        leftSection={<RotateIcon size={20} />}
+                                        onClick={open3DModal}
+                                        color="#2E7D32"
+                                        pl={8}
+                                        pr={8}
+                                    >
+                                        View 3D
+                                    </Button>
+                                }
+                                {hasContentsPic &&
+                                    <Button
+                                        variant="transparent"
+                                        leftSection={<BoxOpenIcon size={20} />}
+                                        onClick={openContentsModal}
+                                        color="#2E7D32"
+                                        pl={8}
+                                        pr={8}
+                                    >
+                                        View Contents
+                                    </Button>
+                                }
                             </div>
                         }
                     </div>
-                    {!isSmallBreakpoint && (hasGlb || hasContentsPic) &&
-                        <Stack 
-                            style={{
-                                marginLeft: 'auto',
-                                paddingLeft: '16px',
-                            }}
-                        >
-                            {hasGlb &&
-                                <Button
-                                    color="black"
-                                    leftSection={<RotateIcon size={20} />}
-                                    onClick={open3DModal}
-                                >
-                                    View 3D
-                                </Button>
-                            }
-                            {hasContentsPic && 
-                                <Button
-                                    color="black"
-                                    leftSection={<BoxOpenIcon size={20} />}
-                                    onClick={openContentsModal}
-                                >
-                                    View contents
-                                </Button>
-                            }
-                        </Stack>
-                    }
                 </div>
                 {isSmallBreakpoint && 
                     <div className="chips-small-breakpoint">
@@ -102,20 +99,26 @@ export const GameInfo: React.FC<GameInfoProps> = ({
                             <Chip label="Played" color="success" variant={chipInfo.hasPlayed ? "filled" : "outlined"} />
                             {hasGlb &&
                                 <Button
-                                    color="black"
+                                    variant="transparent"
                                     leftSection={<RotateIcon size={20} />}
                                     onClick={open3DModal}
+                                    color="#2E7D32"
+                                    pl={8}
+                                    pr={8}
                                 >
                                     View 3D
                                 </Button>
                             }
                             {hasContentsPic && 
                                 <Button
-                                    color="black"
+                                    variant="transparent"
                                     leftSection={<BoxOpenIcon size={20} />}
                                     onClick={openContentsModal}
+                                    color="#2E7D32"
+                                    pl={8}
+                                    pr={8}
                                 >
-                                    View contents
+                                    View Contents
                                 </Button>
                             }
                         </div>
