@@ -144,10 +144,6 @@ h2 {
     margin-bottom: 0;
 }
 
-h2:hover {
-    color: rgb(191,0,0);
-}
-
 h1 {
     text-align: center;
 }
