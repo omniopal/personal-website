@@ -53,7 +53,7 @@ export const GameCollection: React.FC<GameCollectionProps> = () => {
     }
 
     const search = query.trim().toLowerCase();
-    const isSearching = search.length > 2;
+    const isSearching = search.length > 1;
 
     const matchesFilter = (game: Game) =>
         filterValue === 'all-games' || (filterValue === 'owned-games' ? game.hasGame : !game.hasGame);
