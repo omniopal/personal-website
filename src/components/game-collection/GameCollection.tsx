@@ -105,6 +105,7 @@ export const GameCollection: React.FC<GameCollectionProps> = () => {
                     onChange={(event) => setQuery(event.currentTarget.value)}
                     leftSection={<SearchIcon size={16} />}
                     rightSection={query && <CloseButton aria-label="Clear search" onClick={() => setQuery('')} />}
+                    styles={{ input: { fontSize: '16px', paddingBottom: 2 } }}
                 />
                 <SegmentedControl
                     value={filterValue}
