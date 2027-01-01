@@ -1,6 +1,6 @@
 import { ExpandLess, ExpandMore } from '@mui/icons-material';
 import { Collapse } from '@mui/material';
-import React, { useState, PropsWithChildren, Children } from 'react';
+import { PropsWithChildren, Children } from 'react';
 import './CollapsibleConsoleButton.css';
 import clsx from 'clsx';
 
@@ -32,16 +32,11 @@ export const CollapsibleConsoleButton: React.FC<CollapsibleConsoleButtonProps> =
         children
     } = props;
 
-    const [isOpen, setIsOpen] = useState<boolean>(false);
+    const isOpen = openIndices.includes(consoleIndex);
     const isPreviousButtonOpen = openIndices.includes(consoleIndex - 1);
 
     const toggleCollapse = () => {
-        if (Children.count(children) === 0) {
-            console.log('Jacob there are no children!');
-        }
-
-        !isOpen ? addOpenIndex(consoleIndex) : removeOpenIndex(consoleIndex);
-        setIsOpen(!isOpen);
+        isOpen ? removeOpenIndex(consoleIndex) : addOpenIndex(consoleIndex);
     };
 
     return (

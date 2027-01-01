@@ -2,7 +2,7 @@ import { Chip, useMediaQuery, useTheme } from '@mui/material';
 import { PropsWithChildren } from 'react';
 import './GameInfo.css';
 import clsx from 'clsx';
-import { Button, Modal, Stack } from '@mantine/core';
+import { Button, Modal } from '@mantine/core';
 import { useDisclosure } from '@mantine/hooks';
 import { GameModelViewer } from '../game-model-viewer/GameModelViewer';
 import { FaBoxOpen as BoxOpenIcon } from "react-icons/fa";

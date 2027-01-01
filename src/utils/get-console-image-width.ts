@@ -10,7 +10,7 @@ const consoleImageDimensions: Record<string, number> = {
     'Nintendo DS': 120,
     'Wii': 100,
     'Nintendo 3DS': 120,
-    'WiiU': 100,
+    'Wii U': 100,
     'Switch': 100,
 }
 
